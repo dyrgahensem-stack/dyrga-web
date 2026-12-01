@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1424">
+  <title>IQ13 by Dyranz — Intelligence Assessment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="IQ13 Home">
+      <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4.5c-7.5 0-13 5.5-13 12.2 0 4.2 2.1 7.2 5.2 9.1v5.7c0 1.2 1 2.2 2.2 2.2h11.2c1.2 0 2.2-1 2.2-2.2v-5.7c3.1-1.9 5.2-4.9 5.2-9.1C33 10 27.5 4.5 20 4.5Z"/><path d="M20 4.5v8m-7.7 3.2 5.1 3.2-3.1 5.2m13.4-8.4-5.1 3.2 3.1 5.2M15 29h10m-9 4h8"/></svg></span>
+      <span class="brand-word">IQ<span>13</span><small>BY DYRANZ</small></span>
+    </a>
+    <nav class="nav">
+      <button class="nav-link active" data-view="home" data-i18n="navHome">Beranda</button>
+      <button class="nav-link" data-view="about" data-i18n="navAbout">Tentang</button>
+      <button class="nav-link" data-view="history" data-i18n="navHistory">Riwayat</button>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-button" id="languageBtn" aria-label="Change language">ID</button>
+      <button class="icon-button" id="themeBtn" aria-label="Toggle theme"><span id="themeIcon">☼</span></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="view active" id="homeView">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">INTELLIGENCE ASSESSMENT PLATFORM</span></div>
+          <h1 data-i18n="heroTitle">Pahami cara berpikirmu.<br><em>Uji potensimu.</em></h1>
+          <p class="hero-description" data-i18n="heroDesc">Tantang kemampuan logika, angka, visual, verbal, dan spasial melalui 50 pertanyaan yang dirancang untuk melatih penalaran.</p>
+          <div class="hero-buttons">
+            <button class="primary-button" id="startButton"><span data-i18n="startTest">Mulai Tes</span><span aria-hidden="true">↗</span></button>
+            <button class="secondary-button" id="aboutButton" data-i18n="learnMore">Pelajari IQ13</button>
+          </div>
+          <div class="trust-note"><span class="shield">◇</span><span data-i18n="privacyNote">Gratis • Tanpa akun • Hasil tersimpan di perangkat ini</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="brain-card">
+            <div class="brain-label"><span>IQ13 / NEURAL LAB</span><span class="live-dot"></span></div>
+            <svg class="brain-svg" viewBox="0 0 420 330" role="img" aria-label="Abstract neural brain illustration">
+              <defs><radialGradient id="brainGlow"><stop stop-color="#25d9ed" stop-opacity=".35"/><stop offset="1" stop-color="#25d9ed" stop-opacity="0"/></radialGradient><linearGradient id="brainLine" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7cf5ff"/><stop offset="1" stop-color="#168dbb"/></linearGradient></defs>
+              <circle cx="210" cy="160" r="135" fill="url(#brainGlow)"/>
+              <g fill="none" stroke="url(#brainLine)" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M207 68c-24-28-72-16-75 19-34 2-47 39-27 62-25 28-8 66 19 73-4 33 26 52 54 36 12 25 37 22 42 1V70c-4-5-8-5-13-2Z"/>
+                <path d="M213 68c24-28 72-16 75 19 34 2 47 39 27 62 25 28 8 66-19 73 4 33-26 52-54 36-12 25-37 22-42 1V70c4-5 8-5 13-2Z"/>
+                <path d="M135 111c19 4 31 17 29 37m-54 1c19-5 37 3 43 20m-17 53c20-15 41-12 54 2m-42-112c-2 19 8 32 25 39m-1-69c18 6 28 18 29 36m-21 70c-5 19 1 33 15 43m-4-117c-3 18 3 31 18 39m102-42c-19 4-31 17-29 37m54 1c-19-5-37 3-43 20m17 53c-20-15-41-12-54 2m42-112c2 19-8 32-25 39m1-69c-18 6-28 18-29 36m21 70c5 19-1 33-15 43m4-117c3 18-3 31-18 39"/>
+                <path d="M210 65v190m-25-132 25 14 25-14m-50 63 25 14 25-14"/>
+              </g>
+              <g fill="#8af7ff"><circle cx="132" cy="87" r="4"/><circle cx="288" cy="87" r="4"/><circle cx="105" cy="150" r="3"/><circle cx="315" cy="150" r="3"/><circle cx="150" cy="250" r="4"/><circle cx="270" cy="250" r="4"/><circle cx="210" cy="65" r="4"/></g>
+              <g stroke="#38cde5" stroke-opacity=".5" stroke-width="1"><path d="M132 87 75 47m156 18 65-37M105 150 42 158m273-8 63 8M150 250l-45 42m165-42 45 42"/></g>
+            </svg>
+            <div class="brain-footer"><span>LOGIC</span><span>·</span><span>REASONING</span><span>·</span><span>PATTERN</span></div>
+          </div>
+          <div class="floating-chip chip-top"><span class="chip-icon">✳</span><span>Think clearly</span></div>
+          <div class="floating-chip chip-bottom"><span class="chip-icon">⌁</span><span>Explore patterns</span></div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div><strong>50</strong><span data-i18n="statQuestions">Pertanyaan</span></div>
+        <div><strong>25<span class="unit"> min</span></strong><span data-i18n="statDuration">Batas waktu</span></div>
+        <div><strong>05</strong><span data-i18n="statCategories">Kategori penalaran</span></div>
+        <div><strong>100%</strong><span data-i18n="statFree">Gratis diakses</span></div>
+      </div>
+
+      <section class="section-block">
+        <div class="section-heading"><div><div class="eyebrow" data-i18n="assessmentAreas">ASSESSMENT AREAS</div><h2 data-i18n="areasTitle">Lima area penalaran.</h2></div><p data-i18n="areasDesc">Lihat berbagai cara berpikir yang akan kamu tantang.</p></div>
+        <div class="category-grid">
+          <article class="category-card"><span class="category-icon">⌘</span><h3 data-i18n="catLogic">Logika</h3><p data-i18n="catLogicDesc">Menemukan hubungan dan kesimpulan.</p><span class="card-index">01 / 05</span></article>
+          <article class="category-card"><span class="category-icon">∑</span><h3 data-i18n="catNumber">Numerik</h3><p data-i18n="catNumberDesc">Mengenali pola dan hubungan angka.</p><span class="card-index">02 / 05</span></article>
+          <article class="category-card"><span class="category-icon">◈</span><h3 data-i18n="catVisual">Visual</h3><p data-i18n="catVisualDesc">Membaca urutan dan pola bentuk.</p><span class="card-index">03 / 05</span></article>
+          <article class="category-card"><span class="category-icon">Aa</span><h3 data-i18n="catVerbal">Verbal</h3><p data-i18n="catVerbalDesc">Memahami makna dan analogi kata.</p><span class="card-index">04 / 05</span></article>
+          <article class="category-card"><span class="category-icon">▧</span><h3 data-i18n="catSpatial">Spasial</h3><p data-i18n="catSpatialDesc">Membayangkan posisi dan rotasi.</p><span class="card-index">05 / 05</span></article>
+        </div>
+      </section>
+      <section class="disclaimer"><span class="disclaimer-icon">ⓘ</span><p data-i18n="disclaimer">IQ13 adalah tes penalaran edukatif. Skor yang ditampilkan merupakan indeks performa dari kuis ini, bukan pengukuran IQ klinis atau diagnosis psikologis.</p></section>
+    </section>
+
+    <section class="view" id="aboutView">
+      <div class="page-heading"><div class="eyebrow">ABOUT THE PLATFORM</div><h1 data-i18n="aboutTitle">Tentang IQ13.</h1><p data-i18n="aboutDesc">Dibuat untuk memberikan pengalaman latihan penalaran yang sederhana, terstruktur, dan mudah diakses.</p></div>
+      <div class="about-panel">
+        <div class="about-mark">IQ<span>13</span><small>BY DYRANZ</small></div>
+        <div><h2 data-i18n="aboutMission">Think beyond the obvious.</h2><p data-i18n="aboutMissionDesc">IQ13 menggabungkan pertanyaan logika, numerik, visual, verbal, dan spasial dalam satu sesi tes mandiri.</p></div>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><span>01</span><h3 data-i18n="aboutFair">Satu sesi terstruktur</h3><p data-i18n="aboutFairDesc">50 pertanyaan dengan waktu maksimal 25 menit.</p></article>
+        <article class="info-card"><span>02</span><h3 data-i18n="aboutPrivate">Privasi lokal</h3><p data-i18n="aboutPrivateDesc">Nama dan hasil disimpan di browser perangkat ini.</p></article>
+        <article class="info-card"><span>03</span><h3 data-i18n="aboutInsight">Analisis performa</h3><p data-i18n="aboutInsightDesc">Lihat persentase per kategori dan tinjau jawaban yang salah.</p></article>
+      </div>
+      <section class="disclaimer"><span class="disclaimer-icon">ⓘ</span><p data-i18n="disclaimer">IQ13 adalah tes penalaran edukatif. Skor yang ditampilkan merupakan indeks performa dari kuis ini, bukan pengukuran IQ klinis atau diagnosis psikologis.</p></section>
+    </section>
+
+    <section class="view" id="historyView">
+      <div class="page-heading"><div class="eyebrow">YOUR ACTIVITY</div><h1 data-i18n="historyTitle">Riwayat tes.</h1><p data-i18n="historyDesc">Hasil tes yang tersimpan di perangkat ini.</p></div>
+      <div id="historyContent" class="history-content"></div>
+    </section>
+
+    <section class="view" id="introView">
+      <button class="back-link" data-view="home">← <span data-i18n="backHome">Kembali ke beranda</span></button>
+      <div class="test-intro-card">
+        <div class="eyebrow">IQ13 / ASSESSMENT SESSION</div>
+        <h1 data-i18n="readyTitle">Siap menguji penalaranmu?</h1>
+        <p data-i18n="readyDesc">Pastikan kamu berada di tempat yang nyaman dan punya waktu luang selama 25 menit.</p>
+        <div class="test-facts"><div><strong>50</strong><span data-i18n="questions">Pertanyaan</span></div><div><strong>25:00</strong><span data-i18n="timeLimit">Batas waktu</span></div><div><strong>1×</strong><span data-i18n="attempt">Kesempatan</span></div></div>
+        <label class="field-label" for="fullName" data-i18n="fullNameLabel">Nama lengkap</label>
+        <input id="fullName" class="text-input" maxlength="60" autocomplete="name" placeholder="Masukkan nama lengkap">
+        <label class="sound-toggle"><input type="checkbox" id="soundToggle" checked><span data-i18n="soundLabel">Aktifkan efek suara (opsional)</span></label>
+        <div class="rules-box"><strong data-i18n="beforeStart">Sebelum memulai:</strong><ul><li data-i18n="rule1">Setiap pertanyaan memiliki satu jawaban terbaik.</li><li data-i18n="rule2">Kamu bisa berpindah soal sebelum mengakhiri tes.</li><li data-i18n="rule3">Timer berjalan setelah tes dimulai dan tes otomatis selesai saat waktu habis.</li><li data-i18n="rule4">Kesempatan tes hanya satu kali pada browser ini.</li></ul></div>
+        <button class="primary-button full-width" id="confirmStart"><span data-i18n="beginNow">Mulai sekarang</span><span>↗</span></button>
+        <p class="form-error" id="startError" role="alert"></p>
+      </div>
+    </section>
+
+    <section class="view" id="testView">
+      <div class="test-topline"><div><div class="eyebrow">IQ13 / LIVE ASSESSMENT</div><strong id="participantName">Participant</strong></div><div class="timer-box"><span class="timer-dot"></span><span id="timer">25:00</span></div></div>
+      <div class="progress-meta"><span id="questionCounter">QUESTION 01 / 50</span><span id="answeredCounter">0 answered</span></div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="question-panel">
+        <div class="question-meta"><span class="category-pill" id="questionCategory">LOGICAL REASONING</span><span class="difficulty-label" id="questionDifficulty">MIXED</span></div>
+        <h2 id="questionText">Question text</h2>
+        <div id="visualPrompt" class="visual-prompt" hidden></div>
+        <div class="options-list" id="optionsList"></div>
+      </div>
+      <div class="test-controls"><button class="secondary-button" id="previousQuestion">← <span data-i18n="previous">Sebelumnya</span></button><div class="question-dots" id="questionDots" aria-label="Question navigation"></div><button class="primary-button" id="nextQuestion"><span data-i18n="next">Berikutnya</span><span>→</span></button></div>
+      <div class="finish-row"><span data-i18n="finishHint">Sudah selesai menjawab?</span><button class="text-button" id="finishButton" data-i18n="finishTest">Akhiri tes</button></div>
+    </section>
+
+    <section class="view" id="resultView">
+      <div class="result-header"><div class="eyebrow">IQ13 / ASSESSMENT REPORT</div><h1 data-i18n="resultTitle">Hasil penalaranmu.</h1><p id="resultGreeting"></p></div>
+      <div class="result-main-grid">
+        <div class="score-card"><span data-i18n="performanceIndex">INDEKS PERFORMA</span><div class="score-number" id="scoreNumber">0<small>/100</small></div><div class="score-band" id="scoreBand">Developing</div><p data-i18n="scoreDisclaimer">Skor kuis edukatif, bukan skor IQ klinis.</p></div>
+        <div class="result-summary"><div class="summary-item"><span data-i18n="correctAnswers">Jawaban benar</span><strong id="correctCount">0 / 50</strong></div><div class="summary-item"><span data-i18n="completionTime">Waktu digunakan</span><strong id="timeUsed">00:00</strong></div><div class="summary-item"><span data-i18n="participant">Peserta</span><strong id="resultName">—</strong></div><div class="summary-item"><span data-i18n="testDate">Tanggal tes</span><strong id="resultDate">—</strong></div></div>
+      </div>
+      <div class="result-section"><div class="section-heading compact"><div><div class="eyebrow">CATEGORY BREAKDOWN</div><h2 data-i18n="categoryAnalysis">Analisis kategori.</h2></div></div><div id="categoryResults" class="category-results"></div></div>
+      <div class="result-section insight-card"><div class="eyebrow">YOUR PROFILE</div><h2 data-i18n="profileTitle">Gambaran kemampuan.</h2><p id="profileText"></p><div class="strength-line"><span data-i18n="strongestArea">Area terkuat</span><strong id="strongestArea">—</strong></div><div class="strength-line"><span data-i18n="growthArea">Area untuk dikembangkan</span><strong id="growthArea">—</strong></div></div>
+      <div class="result-actions"><button class="primary-button" id="downloadResult"><span data-i18n="downloadImage">Unduh hasil sebagai gambar</span> ↓</button><button class="secondary-button" id="reviewWrong"><span data-i18n="reviewWrong">Tinjau jawaban salah</span></button><button class="secondary-button" id="goHome" data-i18n="backHome">Kembali ke beranda</button></div>
+      <div class="disclaimer"><span class="disclaimer-icon">ⓘ</span><p data-i18n="disclaimer">IQ13 adalah tes penalaran edukatif. Skor yang ditampilkan merupakan indeks performa dari kuis ini, bukan pengukuran IQ klinis atau diagnosis psikologis.</p></div>
+    </section>
+
+    <section class="view" id="reviewView">
+      <button class="back-link" id="backToResult">← <span data-i18n="backResult">Kembali ke hasil</span></button>
+      <div class="page-heading"><div class="eyebrow">ANSWER REVIEW</div><h1 data-i18n="reviewTitle">Mari pelajari jawabanmu.</h1><p data-i18n="reviewDesc">Berikut pertanyaan yang belum kamu jawab dengan tepat.</p></div>
+      <div id="wrongAnswers" class="review-list"></div>
+    </section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> IQ13 by Dyranz</span><span data-i18n="footerTag">Think clearly. Keep exploring.</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
